@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d04df612-bb92-494e-8edf-559ad222e80b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configServer/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/configServer/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configServer/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/configServer/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configServer/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/configServer/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configServer/target/configServer.jar" beforeDir="false" afterPath="$PROJECT_DIR$/configServer/target/configServer.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configServer/target/configServer.jar.original" beforeDir="false" afterPath="$PROJECT_DIR$/configServer/target/configServer.jar.original" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eurekaServer/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/eurekaServer/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/src/main/java/com/sntgzrr/configs/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/src/main/java/com/sntgzrr/configs/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/target/classes/com/sntgzrr/configs/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/target/classes/com/sntgzrr/configs/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/target/gateway.jar" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/target/gateway.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/target/gateway.jar.original" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/target/gateway.jar.original" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/gateway/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/keycloak-export/digital-money-house-realm.json" beforeDir="false" afterPath="$PROJECT_DIR$/keycloak-export/digital-money-house-realm.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/keycloak-export/master-realm.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/registrationUserService/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/registrationUserService/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/registrationUserService/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/registrationUserService/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/registrationUserService/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/registrationUserService/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/registrationUserService/target/registrationUserService.jar" beforeDir="false" afterPath="$PROJECT_DIR$/registrationUserService/target/registrationUserService.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/registrationUserService/target/registrationUserService.jar.original" beforeDir="false" afterPath="$PROJECT_DIR$/registrationUserService/target/registrationUserService.jar.original" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/userService/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/src/main/java/com/sntgzrr/configs/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/userService/src/main/java/com/sntgzrr/configs/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/userService/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/configs/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/configs/SecurityConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Account.class" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Account.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Activity.class" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Activity.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Card.class" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Card.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Transaction.class" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Transaction.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Transfer.class" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/classes/com/sntgzrr/models/Transfer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/userService.jar" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/userService.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/userService/target/userService.jar.original" beforeDir="false" afterPath="$PROJECT_DIR$/userService/target/userService.jar.original" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Record" />
+        <option value="Interface" />
+        <option value="Dockerfile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="2excuG2J4k4QhuLF23HmUgAluK4" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;JUnit.TestsSpringll.getTestDash01.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TestsSpringll.getTestDash02.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TestsSpringll.getTestDash03.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ConfigServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.EurekaServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.RegistrationUserServiceApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.RegistrationUserServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.UserServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Curso BackEnd/Desafío profesional back-end/digitalMoneyHouse/back-main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.sntgzrr" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.sntgzrr.TestBack.Spring2" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="JUnit.TC_DASHB_001.getTestDash01">
+    <configuration name="TC_DASHB_001.getTestDash01" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="userService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.sntgzrr.TestBack.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.sntgzrr.TestBack" />
+      <option name="MAIN_CLASS_NAME" value="com.sntgzrr.TestBack.TC_DASHB_001" />
+      <option name="METHOD_NAME" value="getTestDash01" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TC_DASHB_001.getTestDash02" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="userService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.sntgzrr.TestBack.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.sntgzrr.TestBack" />
+      <option name="MAIN_CLASS_NAME" value="com.sntgzrr.TestBack.TC_DASHB_001" />
+      <option name="METHOD_NAME" value="getTestDash02" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TC_DASHB_001.getTestDash03" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="userService" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.sntgzrr.TestBack.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.sntgzrr.TestBack" />
+      <option name="MAIN_CLASS_NAME" value="com.sntgzrr.TestBack.TC_DASHB_001" />
+      <option name="METHOD_NAME" value="getTestDash03" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConfigServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="configServer" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sntgzrr.ConfigServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="eurekaServer" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sntgzrr.EurekaServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sntgzrr.GatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RegistrationUserServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="registrationUserService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sntzgrr.RegistrationUserServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.sntzgrr.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="userService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sntgzrr.UserServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.TC_DASHB_001.getTestDash03" />
+        <item itemvalue="JUnit.TC_DASHB_001.getTestDash02" />
+        <item itemvalue="JUnit.TC_DASHB_001.getTestDash01" />
+        <item itemvalue="Spring Boot.RegistrationUserServiceApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d04df612-bb92-494e-8edf-559ad222e80b" name="Changes" comment="" />
+      <created>1712849891441</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1712849891441</updated>
+      <workItem from="1712849892458" duration="21206000" />
+      <workItem from="1712927631655" duration="416000" />
+      <workItem from="1712928072292" duration="56000" />
+      <workItem from="1712928308139" duration="2226000" />
+      <workItem from="1712971234665" duration="7078000" />
+      <workItem from="1713048844838" duration="13575000" />
+      <workItem from="1713190802083" duration="15814000" />
+      <workItem from="1713279080702" duration="10209000" />
+      <workItem from="1713306340062" duration="13268000" />
+      <workItem from="1713366268616" duration="23746000" />
+      <workItem from="1713405195819" duration="7079000" />
+      <workItem from="1713452093425" duration="5286000" />
+      <workItem from="1713479612823" duration="1679000" />
+      <workItem from="1713800486918" duration="122000" />
+      <workItem from="1713801021481" duration="504000" />
+      <workItem from="1713801934607" duration="7687000" />
+      <workItem from="1714065125010" duration="379000" />
+      <workItem from="1716257876118" duration="716000" />
+      <workItem from="1716313877751" duration="15708000" />
+      <workItem from="1716409594490" duration="7225000" />
+      <workItem from="1716559043824" duration="15781000" />
+      <workItem from="1716597585600" duration="63000" />
+      <workItem from="1716939453342" duration="9792000" />
+      <workItem from="1716987004252" duration="9342000" />
+      <workItem from="1717117493327" duration="841000" />
+      <workItem from="1717366279292" duration="2871000" />
+      <workItem from="1717370473598" duration="11506000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>
